@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================== */
+/* Estilos personalizados para React-Calendar      */
+/* =============================================== */
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+  line-height: 1.25em;
+}
+
+/* Estilo para los botones de navegación (mes y flechas) */
+.react-calendar__navigation button {
+  color: #1d4ed8; /* Azul-700 */
+  min-width: 44px;
+  background: none;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #eff6ff; /* Azul-50 */
+}
+
+/* Estilo para los días de la semana (L, M, M...) */
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+  font-weight: 600;
+  color: #6b7280; /* Gray-500 */
+}
+
+/* Estilo general para los días del mes */
+.react-calendar__tile {
+  background: none;
+  text-align: center;
+  padding: 0.75em 0.5em;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.react-calendar__tile:disabled {
+  background-color: #f3f4f6; /* Gray-100 */
+  color: #d1d5db; /* Gray-300 */
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #eff6ff; /* Azul-50 */
+}
+
+/* Estilo para el día seleccionado */
+.react-calendar__tile--active {
+  background-color: #3b82f6 !important; /* Azul-500 */
+  color: white !important;
+}
+
+/* Estilo para el día de hoy */
+.react-calendar__tile--now {
+  background-color: #dbeafe; /* Azul-200 */
+}
+.react-calendar__tile--now:enabled:hover,
+.react-calendar__tile--now:enabled:focus {
+  background-color: #93c5fd; /* Azul-300 */
+}
+
+/* Contenedor para el marcador de eventos */
+.event-marker-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5px;
+  margin-top: 2px;
+}
+
+/* El punto que indica un evento */
+.event-marker {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #1d4ed8; /* Azul-700 */
+}
+
+/* Oculta el marcador en el día activo para que no se vea un punto azul sobre fondo azul */
+.react-calendar__tile--active .event-marker {
+  background-color: white;
+}

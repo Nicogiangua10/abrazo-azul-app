@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "688075481328",
+    "project_id": "abrazo-azul",
+    "storage_bucket": "abrazo-azul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688075481328:android:cf3aa48075768d5d3ae235",
+        "android_client_info": {
+          "package_name": "com.abrazoazul.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "688075481328-qbph82gatrbh2ot2nkbkfqmq1t3asuii.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abrazoazul.app",
+            "certificate_hash": "1c3f31fbcadbb19af5245c4794825d9374e4d700"
+          }
+        },
+        {
+          "client_id": "688075481328-66k17ouvkrgers4dt4hsmkpotacah4t6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAen0gxc0h8eAaaZCEp2NsLlzhKxotUqys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "688075481328-66k17ouvkrgers4dt4hsmkpotacah4t6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
